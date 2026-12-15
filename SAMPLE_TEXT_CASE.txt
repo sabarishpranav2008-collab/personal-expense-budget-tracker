@@ -1,0 +1,7 @@
+Sample test values (illustrative):
+Monthly budget: Rs. 5000
+Expense 1: 15-12-2026 | Food | Lunch | Rs. 500 | Cash
+Expense 2: 15-12-2026 | Travel | Bus | Rs. 300 | UPI
+Expected total: Rs. 800
+Expected remaining budget: Rs. 4200
+Note: Run the program yourself and capture genuine output screenshots for submission.
