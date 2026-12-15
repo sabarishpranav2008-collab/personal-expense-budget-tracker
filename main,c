@@ -1,0 +1,46 @@
+#include <stdio.h>
+#include "project.h"
+
+int main(void)
+{
+    int choice;
+    loadExpenses();
+    loadBudget();
+
+    do {
+        printf("\n====================================\n");
+        printf(" PERSONAL EXPENSE AND BUDGET TRACKER\n");
+        printf("====================================\n");
+        printf("1. Add Expense\n");
+        printf("2. View All Expenses\n");
+        printf("3. Search Expense by ID\n");
+        printf("4. Set Monthly Budget\n");
+        printf("5. Check Budget\n");
+        printf("6. Generate Expense Report\n");
+        printf("7. Category-wise Summary\n");
+        printf("0. Exit\n");
+        printf("------------------------------------\n");
+        printf("Enter your choice: ");
+
+        if (scanf("%d", &choice) != 1) {
+            int ch;
+            while ((ch = getchar()) != '\n' && ch != EOF) { }
+            printf("Invalid input. Enter a number.\n");
+            continue;
+        }
+
+        switch (choice) {
+            case 1: addExpense(); break;
+            case 2: listExpenses(); break;
+            case 3: searchExpense(); break;
+            case 4: setBudget(); break;
+            case 5: checkBudget(); break;
+            case 6: generateReport(); break;
+            case 7: showCategorySummary(); break;
+            case 0: printf("Thank you for using the application!\n"); break;
+            default: printf("Invalid choice. Try again.\n");
+        }
+    } while (choice != 0);
+
+    return 0;
+}
